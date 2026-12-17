@@ -1,5 +1,14 @@
-/*
-  Cache-Control: no-cache, no-store, must-revalidate
-
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/data/*
+  Cache-Control: no-cache
 /images/*
+  Cache-Control: public, max-age=86400
+/logos/*
+  Cache-Control: public, max-age=604800
+/viernes-negro/*
+  Cache-Control: public, max-age=86400
+/ofertas-contado/*
   Cache-Control: public, max-age=86400
